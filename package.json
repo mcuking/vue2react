@@ -52,7 +52,7 @@
     "@babel/types": "^7.4.0",
     "chalk": "^2.4.2",
     "commander": "^2.20.0",
-    "inquirer": "^6.3.1",
+    "inquirer": "^14.3.1",
     "prettier": "^1.18.2",
     "vue-template-compiler": "^2.6.10"
   },
